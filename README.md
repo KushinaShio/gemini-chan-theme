@@ -7,7 +7,9 @@
 <p align="center">
   融合 <strong>Gemini娘（小基米 / 哈基米）</strong> 拟人设定的 Antigravity 双模式（Dark + Light）UI 主题插件。
 </p>
-
+<p align="center">
+  人类注释：只有这一行注释是人类写的，其余内容由Gemini 4 Neon自动完成。
+</p>
 ---
 
 ## 视觉特色
