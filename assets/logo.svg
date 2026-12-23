@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="16" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2352"/>
+      <stop offset="52%" stop-color="#352D7A"/>
+      <stop offset="100%" stop-color="#151836"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#78C0FF"/>
+      <stop offset="50%" stop-color="#9A84FF"/>
+      <stop offset="100%" stop-color="#F790BD"/>
+    </linearGradient>
+    <linearGradient id="starGrad" x1="36" y1="30" x2="92" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8FD4FF"/>
+      <stop offset="48%" stop-color="#B79CFF"/>
+      <stop offset="100%" stop-color="#FFB2D6"/>
+    </linearGradient>
+    <linearGradient id="earL" x1="26" y1="22" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#78C0FF"/>
+      <stop offset="100%" stop-color="#6B5CE7"/>
+    </linearGradient>
+    <linearGradient id="earR" x1="102" y1="22" x2="80" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F790BD"/>
+      <stop offset="100%" stop-color="#7C63F0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Cat ears silhouette with ~10% outer padding -->
+  <path d="M26 52 L22 23 C22 19.5 26 18 29 20.5 L51 37 Z" fill="url(#earL)" stroke="#DCE4FF" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M30 44 L28 28 L42 38 Z" fill="#F790BD" opacity="0.72"/>
+
+  <path d="M102 52 L106 23 C106 19.5 102 18 99 20.5 L77 37 Z" fill="url(#earR)" stroke="#DCE4FF" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M98 44 L100 28 L86 38 Z" fill="#F8C967" opacity="0.72"/>
+
+  <!-- Emblem circular medallion -->
+  <circle cx="64" cy="68" r="44" fill="url(#bgGrad)" stroke="url(#ringGrad)" stroke-width="3.5"/>
+
+  <!-- Subtle orbit arc -->
+  <ellipse cx="64" cy="68" rx="34" ry="13" transform="rotate(-20 64 68)" fill="none" stroke="#B7C4FF" stroke-width="1.3" stroke-opacity="0.4"/>
+
+  <!-- Central Gemini 4-pointed star -->
+  <path d="M64 36 C66.2 53.5 74.5 61.8 92 64 C74.5 66.2 66.2 74.5 64 92 C61.8 74.5 53.5 66.2 36 64 C53.5 61.8 61.8 53.5 64 36 Z" fill="url(#starGrad)"/>
+
+  <!-- Heterochromia twin star jewels (left rose-pink, right amber-gold) -->
+  <circle cx="44" cy="83" r="5.2" fill="#F790BD"/>
+  <circle cx="42.6" cy="81.6" r="1.6" fill="#FFFFFF" opacity="0.9"/>
+
+  <circle cx="84" cy="83" r="5.2" fill="#F8C967"/>
+  <circle cx="82.6" cy="81.6" r="1.6" fill="#FFFFFF" opacity="0.9"/>
+
+  <!-- Tiny sparkle accents -->
+  <path d="M87 48 C87.5 51 89 52.5 92 53 C89 53.5 87.5 55 87 58 C86.5 55 85 53.5 82 53 C85 52.5 86.5 51 87 48 Z" fill="#FFFFFF" opacity="0.92"/>
+  <circle cx="40" cy="51" r="2" fill="#78C0FF" opacity="0.9"/>
+</svg>

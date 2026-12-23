@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="auroraBlue" cx="18%" cy="16%" r="55%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#6E63FF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#101222" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraPink" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#F790BD" stop-opacity="0.13"/>
+      <stop offset="48%" stop-color="#8B7CFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#101222" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraGold" cx="76%" cy="84%" r="42%">
+      <stop offset="0%" stop-color="#F8C967" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#8B7CFF" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#101222" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraMint" cx="20%" cy="82%" r="38%">
+      <stop offset="0%" stop-color="#63E2B7" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#101222" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbonGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78C0FF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#78C0FF" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#9A84FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F790BD" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ribbonGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F790BD" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#8B7CFF" stop-opacity="0.14"/>
+      <stop offset="78%" stop-color="#F8C967" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F8C967" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="starLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A6DAFF"/>
+      <stop offset="50%" stop-color="#C8B6FF"/>
+      <stop offset="100%" stop-color="#FFBCD9"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .twinkle-a { animation: twinkle 6.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .twinkle-b { animation: twinkle 8.5s ease-in-out 2.1s infinite; transform-box: fill-box; transform-origin: center; }
+    .twinkle-c { animation: twinkle 10.5s ease-in-out 4.4s infinite; transform-box: fill-box; transform-origin: center; }
+    .drift-a   { animation: drift 22s ease-in-out infinite alternate; }
+    .drift-b   { animation: drift 28s ease-in-out 3s infinite alternate-reverse; }
+    .pulse-orb { animation: orbPulse 14s ease-in-out infinite alternate; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.28; transform: scale(0.88); }
+      50% { opacity: 0.88; transform: scale(1.1); }
+    }
+    @keyframes drift {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(18px, -12px); }
+    }
+    @keyframes orbPulse {
+      0% { opacity: 0.72; }
+      100% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .twinkle-a, .twinkle-b, .twinkle-c, .drift-a, .drift-b, .pulse-orb { animation: none !important; }
+    }
+  </style>
+
+  <!-- Soft ambient aurora washes -->
+  <g class="pulse-orb">
+    <rect width="1600" height="1000" fill="url(#auroraBlue)"/>
+    <rect width="1600" height="1000" fill="url(#auroraPink)"/>
+    <rect width="1600" height="1000" fill="url(#auroraGold)"/>
+    <rect width="1600" height="1000" fill="url(#auroraMint)"/>
+  </g>
+
+  <!-- Flowing aurora star-ribbons (outer upper & lower sweep) -->
+  <g class="drift-a" fill="none">
+    <path d="M-80 210 C260 110, 560 280, 940 165 C1240 75, 1460 170, 1680 120" stroke="url(#ribbonGrad1)" stroke-width="2.2"/>
+    <path d="M-60 236 C280 140, 590 302, 960 192 C1255 106, 1480 195, 1690 148" stroke="url(#ribbonGrad1)" stroke-width="0.9" opacity="0.65"/>
+  </g>
+  <g class="drift-b" fill="none">
+    <path d="M-90 835 C290 740, 620 915, 1020 800 C1300 720, 1490 815, 1690 770" stroke="url(#ribbonGrad2)" stroke-width="1.8"/>
+  </g>
+
+  <!-- Subtle Gemini twin-star constellation (left upper margin) -->
+  <g opacity="0.32" stroke="#9AA8FF" stroke-width="0.9" fill="none">
+    <polyline points="118,176 184,228 248,196 296,262"/>
+    <polyline points="184,228 156,318 228,368"/>
+    <line x1="248" y1="196" x2="228" y2="368" stroke-dasharray="3 5" opacity="0.6"/>
+  </g>
+  <circle cx="118" cy="176" r="2.6" fill="#F790BD" opacity="0.68"/>
+  <circle cx="248" cy="196" r="2.8" fill="#F8C967" opacity="0.68"/>
+  <circle cx="184" cy="228" r="1.8" fill="#A6DAFF" opacity="0.6"/>
+  <circle cx="296" cy="262" r="1.6" fill="#C8B6FF" opacity="0.5"/>
+  <circle cx="156" cy="318" r="1.5" fill="#78C0FF" opacity="0.45"/>
+  <circle cx="228" cy="368" r="2" fill="#B794FF" opacity="0.5"/>
+
+  <!-- Subtle geometric cat-ear + starlight crest watermark (upper-right quiet margin) -->
+  <g transform="translate(1395 162)" opacity="0.24" fill="none">
+    <path d="M-36 16 L-44 -18 C-44.5 -21 -41 -23 -38 -20 L-12 -1" stroke="#78C0FF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M36 16 L44 -18 C44.5 -21 41 -23 38 -20 L12 -1" stroke="#F790BD" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-12 -1 Q0 -5 12 -1" stroke="#B794FF" stroke-width="1.2"/>
+    <ellipse cx="0" cy="22" rx="54" ry="16" transform="rotate(-14 0 22)" stroke="#A5B4FF" stroke-width="1" stroke-dasharray="4 6" opacity="0.65"/>
+    <circle cx="-16" cy="18" r="3" fill="#F790BD" opacity="0.85"/>
+    <circle cx="16" cy="18" r="3" fill="#F8C967" opacity="0.85"/>
+  </g>
+
+  <!-- Four-pointed Gemini stars scattered cleanly near outer edges -->
+  <g fill="url(#starLight)">
+    <path class="twinkle-a" d="M168 104 C170 118 176 124 190 126 C176 128 170 134 168 148 C166 134 160 128 146 126 C160 124 166 118 168 104 Z"/>
+    <path class="twinkle-b" d="M1452 274 C1453.5 285 1458 289.5 1469 291 C1458 292.5 1453.5 297 1452 308 C1450.5 297 1446 292.5 1435 291 C1446 289.5 1450.5 285 1452 274 Z"/>
+    <path class="twinkle-c" d="M132 742 C133.5 752 138 756.5 148 758 C138 759.5 133.5 764 132 774 C130.5 764 126 759.5 116 758 C126 756.5 130.5 752 132 742 Z"/>
+    <path class="twinkle-a" d="M1412 790 C1414 804 1420 810 1434 812 C1420 814 1414 820 1412 834 C1410 820 1404 814 1390 812 C1404 810 1410 804 1412 790 Z"/>
+    <path class="twinkle-b" d="M1288 104 C1289 111 1292 114 1299 115 C1292 116 1289 119 1288 126 C1287 119 1284 116 1277 115 C1284 114 1287 111 1288 104 Z" fill="#F8C967"/>
+    <path class="twinkle-c" d="M312 866 C313 873 316 876 323 877 C316 878 313 881 312 888 C311 881 308 878 301 877 C308 876 311 873 312 866 Z" fill="#F790BD"/>
+  </g>
+
+  <!-- Fine distant starlight dust -->
+  <g opacity="0.45">
+    <circle cx="96" cy="462" r="1.4" fill="#78C0FF"/>
+    <circle cx="212" cy="596" r="1.2" fill="#F790BD"/>
+    <circle cx="1378" cy="498" r="1.5" fill="#F8C967"/>
+    <circle cx="1496" cy="614" r="1.3" fill="#B794FF"/>
+    <circle cx="420" cy="112" r="1.2" fill="#A6DAFF"/>
+    <circle cx="1165" cy="872" r="1.4" fill="#63E2B7"/>
+    <circle cx="242" cy="816" r="1.1" fill="#F8C967"/>
+    <circle cx="1322" cy="364" r="1.2" fill="#F790BD"/>
+  </g>
+</svg>

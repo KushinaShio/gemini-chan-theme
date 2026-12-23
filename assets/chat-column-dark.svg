@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <!-- Left rail: sky-blue -> violet -> left-eye rose-pink -->
+    <linearGradient id="railLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#78C0FF" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#78C0FF" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#8B7CFF" stop-opacity="0.26"/>
+      <stop offset="84%" stop-color="#F790BD" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#F790BD" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Right rail: violet -> right-eye amber-gold -> sky-blue -->
+    <linearGradient id="railRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8B7CFF" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#B794FF" stop-opacity="0.32"/>
+      <stop offset="52%" stop-color="#F8C967" stop-opacity="0.28"/>
+      <stop offset="84%" stop-color="#78C0FF" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#78C0FF" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Soft lateral mist along the column borders -->
+    <linearGradient id="edgeGlowLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B7CFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#8B7CFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edgeGlowRight" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#F790BD" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#F790BD" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Gliding shooting-star streak gradients -->
+    <linearGradient id="glidePink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F790BD" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F790BD" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#78C0FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glideGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#78C0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F8C967" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8B7CFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .glide-down { animation: glideDown 14s ease-in-out infinite; }
+    .glide-up   { animation: glideUp 17s ease-in-out 3s infinite; }
+    @keyframes glideDown {
+      0%   { transform: translateY(-180px); opacity: 0; }
+      18%  { opacity: 0.9; }
+      82%  { opacity: 0.9; }
+      100% { transform: translateY(1080px); opacity: 0; }
+    }
+    @keyframes glideUp {
+      0%   { transform: translateY(1080px); opacity: 0; }
+      18%  { opacity: 0.85; }
+      82%  { opacity: 0.85; }
+      100% { transform: translateY(-180px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .glide-down, .glide-up { animation: none !important; opacity: 0 !important; }
+    }
+  </style>
+
+  <!-- Subtle stretch-safe edge mist -->
+  <rect x="0" y="0" width="32" height="1000" fill="url(#edgeGlowLeft)"/>
+  <rect x="968" y="0" width="32" height="1000" fill="url(#edgeGlowRight)"/>
+
+  <!-- Crisp non-scaling editorial starlight rails -->
+  <line x1="6" y1="36" x2="6" y2="964" stroke="url(#railLeft)" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+  <line x1="994" y1="36" x2="994" y2="964" stroke="url(#railRight)" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+
+  <!-- Delicate secondary inner dotted rails -->
+  <line x1="12" y1="140" x2="12" y2="860" stroke="#9AA8FF" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="2 10" vector-effect="non-scaling-stroke"/>
+  <line x1="988" y1="140" x2="988" y2="860" stroke="#F8C967" stroke-opacity="0.11" stroke-width="1" stroke-dasharray="2 10" vector-effect="non-scaling-stroke"/>
+
+  <!-- Gliding heterochromia starlight glints along the outer rails -->
+  <line class="glide-down" x1="6" y1="0" x2="6" y2="110" stroke="url(#glidePink)" stroke-width="2" vector-effect="non-scaling-stroke"/>
+  <line class="glide-up" x1="994" y1="0" x2="994" y2="110" stroke="url(#glideGold)" stroke-width="2" vector-effect="non-scaling-stroke"/>
+</svg>

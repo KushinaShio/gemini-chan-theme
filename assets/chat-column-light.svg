@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="railLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#3B82F6" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#5B4CE6" stop-opacity="0.24"/>
+      <stop offset="84%" stop-color="#C42B74" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#C42B74" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="railRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B4CE6" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#6D5CE8" stop-opacity="0.26"/>
+      <stop offset="52%" stop-color="#C47800" stop-opacity="0.24"/>
+      <stop offset="84%" stop-color="#2563EB" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edgeGlowLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5B4CE6" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#5B4CE6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edgeGlowRight" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#C42B74" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#C42B74" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glidePink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C42B74" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D9468F" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glideGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D98A1A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#5B4CE6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .glide-down { animation: glideDown 14s ease-in-out infinite; }
+    .glide-up   { animation: glideUp 17s ease-in-out 3s infinite; }
+    @keyframes glideDown {
+      0%   { transform: translateY(-180px); opacity: 0; }
+      18%  { opacity: 0.85; }
+      82%  { opacity: 0.85; }
+      100% { transform: translateY(1080px); opacity: 0; }
+    }
+    @keyframes glideUp {
+      0%   { transform: translateY(1080px); opacity: 0; }
+      18%  { opacity: 0.8; }
+      82%  { opacity: 0.8; }
+      100% { transform: translateY(-180px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .glide-down, .glide-up { animation: none !important; opacity: 0 !important; }
+    }
+  </style>
+
+  <!-- Subtle stretch-safe edge mist -->
+  <rect x="0" y="0" width="32" height="1000" fill="url(#edgeGlowLeft)"/>
+  <rect x="968" y="0" width="32" height="1000" fill="url(#edgeGlowRight)"/>
+
+  <!-- Crisp non-scaling editorial starlight rails -->
+  <line x1="6" y1="36" x2="6" y2="964" stroke="url(#railLeft)" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+  <line x1="994" y1="36" x2="994" y2="964" stroke="url(#railRight)" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+
+  <!-- Delicate secondary inner dotted rails -->
+  <line x1="12" y1="140" x2="12" y2="860" stroke="#5B65B8" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="2 10" vector-effect="non-scaling-stroke"/>
+  <line x1="988" y1="140" x2="988" y2="860" stroke="#C47800" stroke-opacity="0.11" stroke-width="1" stroke-dasharray="2 10" vector-effect="non-scaling-stroke"/>
+
+  <!-- Gliding heterochromia starlight glints along the outer rails -->
+  <line class="glide-down" x1="6" y1="0" x2="6" y2="110" stroke="url(#glidePink)" stroke-width="2" vector-effect="non-scaling-stroke"/>
+  <line class="glide-up" x1="994" y1="0" x2="994" y2="110" stroke="url(#glideGold)" stroke-width="2" vector-effect="non-scaling-stroke"/>
+</svg>
