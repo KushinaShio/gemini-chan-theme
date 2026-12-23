@@ -7,8 +7,63 @@
 <p align="center">
   融合 <strong>Gemini娘（小基米 / 哈基米）</strong> 拟人设定的 Antigravity 双模式（Dark + Light）UI 主题插件。
 </p>
-> 人类注释：只有这一行注释是人类写的，其余内容由Gemini 4 Neon自动完成。
+<p align="center">人类注释：只有这一行注释是人类写的，其余内容由Gemini 4 Neon自动完成。</p>
+
 ---
+
+## 界面预览
+
+> 以下为基于本主题真实配色 Token（`themes/*.json`）与内置壁纸资源（`assets/*`）渲染的 Antigravity UI 效果示意图。
+
+### 首页与对话界面对比（Dark vs Light）
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">🌙 星夜 Dark（<code>gemini-chan-dark</code>）</th>
+      <th align="center">☀️ 晴空 Light（<code>gemini-chan-light</code>）</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <img src="docs/preview-home-dark.png" alt="星夜 Dark 首页界面示意图" width="100%" /><br />
+        <sub><strong>首页视图（Home）</strong> · 暗夜极光插画自然渐隐 + 毛玻璃欢迎胶囊</sub>
+      </td>
+      <td align="center">
+        <img src="docs/preview-home-light.png" alt="晴空 Light 首页界面示意图" width="100%" /><br />
+        <sub><strong>首页视图（Home）</strong> · 晴空白云插画自然渐隐 + 清透高对比控件</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="docs/preview-chat-dark.png" alt="星夜 Dark 对话与语法高亮示意图" width="100%" /><br />
+        <sub><strong>对话视图（Chat）</strong> · 动态星轨背景 + 粉/金流光阅读栏边线 + 语法高亮</sub>
+      </td>
+      <td align="center">
+        <img src="docs/preview-chat-light.png" alt="晴空 Light 对话与语法高亮示意图" width="100%" /><br />
+        <sub><strong>对话视图（Chat）</strong> · 晴空星轨背景 + 莓粉/琥珀金边线 + 语法高亮</sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### 双模式配色与语法高亮总览
+
+<p align="center">
+  <img src="docs/preview-palette.png" alt="星夜 Dark 与晴空 Light 双模式配色色卡" width="100%" />
+</p>
+
+<details>
+<summary>点击展开查看首页插画原图（<code>assets/home-dark.jpg</code> / <code>assets/home-light.jpg</code>）</summary>
+<br />
+<table>
+  <tr>
+    <td align="center"><img src="assets/home-dark.jpg" alt="Dark 模式首页原图" width="100%" /><br /><sub>星夜 Dark 原图</sub></td>
+    <td align="center"><img src="assets/home-light.jpg" alt="Light 模式首页原图" width="100%" /><br /><sub>晴空 Light 原图</sub></td>
+  </tr>
+</table>
+</details>
 
 ## 视觉特色
 
@@ -27,14 +82,20 @@ gemini-chan-theme/
 ├── themes/
 │   ├── gemini-chan-dark.json      # 星夜 Dark 主题
 │   └── gemini-chan-light.json     # 晴空 Light 主题
-└── assets/
-    ├── logo.svg                   # 插件图标
-    ├── home-dark.jpg              # Dark 模式首页插画
-    ├── home-light.jpg             # Light 模式首页插画
-    ├── chat-dark.svg              # Dark 模式对话背景（动态 SVG）
-    ├── chat-column-dark.svg       # Dark 模式阅读栏流光边线（动态 SVG）
-    ├── chat-light.svg             # Light 模式对话背景（动态 SVG）
-    └── chat-column-light.svg      # Light 模式阅读栏流光边线（动态 SVG）
+├── assets/
+│   ├── logo.svg                   # 插件图标
+│   ├── home-dark.jpg              # Dark 模式首页插画
+│   ├── home-light.jpg             # Light 模式首页插画
+│   ├── chat-dark.svg              # Dark 模式对话背景（动态 SVG）
+│   ├── chat-column-dark.svg       # Dark 模式阅读栏流光边线（动态 SVG）
+│   ├── chat-light.svg             # Light 模式对话背景（动态 SVG）
+│   └── chat-column-light.svg      # Light 模式阅读栏流光边线（动态 SVG）
+└── docs/
+    ├── preview-home-dark.png      # Dark 首页 UI 示意图
+    ├── preview-home-light.png     # Light 首页 UI 示意图
+    ├── preview-chat-dark.png      # Dark 对话与代码高亮示意图
+    ├── preview-chat-light.png     # Light 对话与代码高亮示意图
+    └── preview-palette.png        # 双模式核心色与语法高亮色卡
 ```
 
 ## 安装方法（macOS / Windows 通用）
