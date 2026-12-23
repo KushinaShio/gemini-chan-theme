@@ -7,9 +7,8 @@
 <p align="center">
   融合 <strong>Gemini娘（小基米 / 哈基米）</strong> 拟人设定的 Antigravity 双模式（Dark + Light）UI 主题插件。
 </p>
-<p align="center">
-  人类注释：只有这一行注释是人类写的，其余内容由Gemini 4 Neon自动完成。
-</p>
+
+---
 
 ## 视觉特色
 
@@ -40,35 +39,28 @@ gemini-chan-theme/
 
 ## 安装方法（macOS / Windows 通用）
 
-将本仓库（除 `.git` 外的所有文件，或直接克隆整个目录）放到 Antigravity 的全局插件目录中即可，**无需针对系统做任何修改**：
+将本插件放到 Antigravity 的全局插件目录中即可，**无需针对系统做任何修改**：
 
-> **注意**：请直接复制或克隆整个目录，不要仅用符号链接指向外部图片文件（壁纸校验要求资源文件位于插件目录内部）。
+> **注意**：请直接复制、解压或克隆整个目录，不要仅用符号链接指向外部图片文件（壁纸校验要求资源文件位于插件目录内部）。
 
-### macOS / Linux
+### 方式一：下载 Release 压缩包（推荐）
+
+前往 [Releases](https://github.com/KushinaShio/gemini-chan-theme/releases) 下载最新版本的 `gemini-chan-theme-v*.zip`，解压后将 `gemini-chan-theme` 目录放入：
+- **macOS / Linux**：`~/.gemini/config/plugins/gemini-chan-theme`
+- **Windows**：`%USERPROFILE%\.gemini\config\plugins\gemini-chan-theme`
+
+### 方式二：Git 克隆安装
+
+#### macOS / Linux
 
 ```bash
-git clone <你的仓库地址> ~/.gemini/config/plugins/gemini-chan-theme
+git clone https://github.com/KushinaShio/gemini-chan-theme.git ~/.gemini/config/plugins/gemini-chan-theme
 ```
 
-或从本地仓库复制：
-
-```bash
-mkdir -p ~/.gemini/config/plugins/gemini-chan-theme
-cp -R plugin.json themes assets ~/.gemini/config/plugins/gemini-chan-theme/
-```
-
-### Windows (PowerShell)
+#### Windows (PowerShell)
 
 ```powershell
-git clone <你的仓库地址> "$env:USERPROFILE\.gemini\config\plugins\gemini-chan-theme"
-```
-
-或从本地仓库复制：
-
-```powershell
-$dst = "$env:USERPROFILE\.gemini\config\plugins\gemini-chan-theme"
-New-Item -ItemType Directory -Force -Path $dst | Out-Null
-Copy-Item -Recurse -Force plugin.json, themes, assets $dst
+git clone https://github.com/KushinaShio/gemini-chan-theme.git "$env:USERPROFILE\.gemini\config\plugins\gemini-chan-theme"
 ```
 
 ## 启用主题
